@@ -15,7 +15,7 @@ def send_job_alert():
 
     jobs = []
 
-    with open("jobs.csv", "r", encoding="utf-8") as file:
+    with open("filtered_jobs.csv", "r", encoding="utf-8") as file:
         reader = csv.DictReader(file)
 
         for job in reader:
