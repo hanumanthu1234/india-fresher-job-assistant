@@ -27,6 +27,9 @@ jobs:
 
       - name: Search jobs
         run: python job_sources.py
+      - name: Filter relevant jobs
+        run: python job_filter.py
+        
 
       - name: Send Gmail alerts
         env:
