@@ -29,15 +29,6 @@ jobs:
         run: python job_sources.py
       - name: Filter relevant jobs
         run: python job_filter.py
-      - name: Save job results
-        uses: actions/upload-artifact@v4
-      with:
-        name: filtered-job-results
-        path: |
-          jobs.csv
-          filtered_jobs.csv
-        if-no-files-found: warn
-        retention-days: 7
         
 
       - name: Send Gmail alerts
